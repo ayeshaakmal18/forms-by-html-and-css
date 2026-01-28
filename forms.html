@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body align="center">
+    <forms action="post">
+      <h1>Payment form</h1>
+      <h2>contact information</h2>
+      <div>
+      <label for="username"></label>
+     <h3> Name: </h3><input type="text" id="username" name="username" placeholder="Enter your username" /></p>
+</div>
+      <div>
+        <h3>Gender:</h3>
+        
+         <input type="radio" id="male" name="gender" valus="male">
+        <label for ="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+      </div>
+      <br>
+
+      <div>
+        <label for="comment">Enter your comment</label>
+        <br>
+        <textarea id="comment" name="comment" rows="4" cols="50"></textarea>
+            
+            </div>
+            <div>
+                <select name="fruits">
+                  <option value="Fruits">...Fruits...</option>
+                <option value="apple">Apple</option>
+                 <option value="mango">Mango</option>
+                <option value="Bananna">bannana</option>
+                </select>
+            </div>
+            <div>
+                <h3>Address:</h3>
+                
+                 <textarea name="address" id="address" cols="20" rows="5"></textarea>
+            </div>
+            <div>
+                <h3>Email:</h3>
+                <input type="email" name="email" id="email">
+            </div>
+            <div>
+              <h3>Pincode:</h3>
+
+              <input type="number" name="pincode" id="pincode">
+            </div>
+            <h2>Payment information</h2>
+            <div>
+            <h3>Card type:</h3>
+            <select name="card type" id="card type"?>
+              <option value="">...select a card type...</option>
+              <option value="visa">Visa</option>
+              <option value="rupay">Rupay</option>
+              <option value="master card">Master card</option>
+            </select>
+            </div>
+            <br>
+            <div>
+              card number<input type="number" name="card number" id="card number">
+            </div>
+            <div>
+            <h3>Expiration date:</h3>
+            <input type="date" name="exp-date" id="exp-date">
+            <br>
+            <h3>cvv</h3>
+            <input type="password" name="cvv" id="cvv">
+            <br>
+            <br>
+            <input type="submit" value="pay now">
+            </div>
+    </forms>
+    <script src="script.js"></script>
+  </body>
+</html>
